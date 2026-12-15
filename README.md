@@ -1,3 +1,5 @@
+> **RTKX Plus**: este fork inclui uma extensão local. Veja [instalação e uso](rtkx-plus/README.md).
+
 <p align="center">
   <img src=".github/assets/rtk-banner.png" alt="RTK — Rust Token Killer. Fewer tokens, more possibilities.">
 </p>
