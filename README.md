@@ -1,4 +1,8 @@
-> **RTKX Plus**: este fork inclui uma extensão local. Veja [instalação e uso](rtkx-plus/README.md).
+## RTKX Plus 0.2 · Roblox Studio, Blender e Luau
+
+Busque em arquivos e respostas do Studio e recupere os trechos originais pelo MCP. [Instalação e configuração](rtkx-plus/README.md) · [Medições e limites](rtkx-plus/BENCHMARK.md)
+
+Este fork mantém o projeto RTK original abaixo. O comando `rtkx` é distribuído separadamente.
 
 <p align="center">
   <img src=".github/assets/rtk-banner.png" alt="RTK — Rust Token Killer. Fewer tokens, more possibilities.">
