@@ -1,6 +1,13 @@
-## RTKX Plus 0.2 · Roblox Studio, Blender e Luau
+## RTKX Plus 0.3 · Roblox Studio, Blender e Luau
 
-Busque em arquivos e respostas do Studio e recupere os trechos originais pelo MCP. [Instalação e configuração](rtkx-plus/README.md) · [Medições e limites](rtkx-plus/BENCHMARK.md)
+Consulte arquivos, cenas e módulos pelo MCP. Reutilize resultados, leia mudanças e recupere os trechos originais. [Guia](rtkx-plus/README.md) · [Medições e limites](rtkx-plus/MEASUREMENTS.md) · [Vídeo de conexão](https://github.com/Rogeriomatador/rtkx/releases/download/v0.3.0-rtkx/rtkx-connected.mp4)
+
+~~~sh
+npm install -g https://github.com/Rogeriomatador/rtkx/releases/download/v0.3.0-rtkx/rtkx-plus-local-0.3.0.tgz
+rtkx connect
+~~~
+
+Use Node.js 24+. No Windows, experimente `rtkx connect --studio auto` com o Studio aberto. Para cadastrar o servidor em outro cliente, gere a configuração com `rtkx config --tools compact` e acrescente suas fontes como descrito no guia.
 
 Este fork mantém o projeto RTK original abaixo. O comando `rtkx` é distribuído separadamente.
 
