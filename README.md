@@ -1,4 +1,11 @@
-## RTKX Plus 0.3 · Roblox Studio, Blender e Luau
+## O RTKX Plus mudou de endereço
+
+O [**RTKX Plus**](https://github.com/Rogeriomatador/rtkx-plus) agora tem repositório próprio. Lá você encontra a [versão atual](https://github.com/Rogeriomatador/rtkx-plus/releases/latest), o [painel de medições](https://rogeriomatador.github.io/rtkx-plus/) e as [instruções de conexão](https://github.com/Rogeriomatador/rtkx-plus/blob/main/AGENTS.md).
+
+Este fork preserva o histórico da extensão e do [RTK original](https://github.com/rtk-ai/rtk), criado pela equipe rtk-ai e seus colaboradores. Os comandos e as medições dos dois projetos são separados.
+
+<details>
+<summary>Arquivo histórico do RTKX Plus 0.3</summary>
 
 Consulte arquivos, cenas e módulos pelo MCP. Reutilize resultados, leia mudanças e recupere os trechos originais. [Guia](rtkx-plus/README.md) · [Medições e limites](rtkx-plus/MEASUREMENTS.md) · [Vídeo de conexão](https://github.com/Rogeriomatador/rtkx/releases/download/v0.3.0-rtkx/rtkx-connected.mp4)
 
@@ -10,6 +17,8 @@ rtkx connect
 Use Node.js 24+. No Windows, experimente `rtkx connect --studio auto` com o Studio aberto. Para cadastrar o servidor em outro cliente, gere a configuração com `rtkx config --tools compact` e acrescente suas fontes como descrito no guia.
 
 Este fork mantém o projeto RTK original abaixo. O comando `rtkx` é distribuído separadamente.
+
+</details>
 
 <p align="center">
   <img src=".github/assets/rtk-banner.png" alt="RTK — Rust Token Killer. Fewer tokens, more possibilities.">
